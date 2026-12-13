@@ -1,0 +1,235 @@
+/* 全体設定 */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: sans-serif;
+color: #333;
+}
+
+.header {
+height: 75px;
+padding: 0 ;
+display: flex;
+justify-content: space-between;
+background-color: #fff;
+position: relative;
+}
+
+.nav {
+display: flex;
+gap: 35px;
+}
+
+.nav img{
+    width: 20%;
+    margin-right: 300px;
+}
+
+.nav ul {
+display: flex;
+align-items: center;
+gap: 35px;
+list-style: none;
+margin-right: 0px;
+text-decoration: none;
+color: #333;
+font-size: 12px;
+font-weight: bold;
+}
+
+.nav .header_button {
+height: 20px;
+background: #f7931e;
+color: #fff;
+padding: 20px 22px;
+margin-top: 20px;
+border-radius: 50px;
+justify-content: center;
+text-align: center;
+}
+
+.hamburger {
+display: none;
+}
+
+/* メイン */
+.main {
+min-height: 790px;
+position: relative;
+overflow: hidden;
+background: #fff;
+}
+
+/* メイン画像 */
+.main_image {
+position: absolute;
+top: 0;
+right: 0;
+width: 100%;
+height: 610px;
+overflow: hidden;
+border-radius: 0 0 50% 25%;
+}
+
+.main_image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+/* キャッチコピー */
+
+.hero-content {
+position: relative;
+padding-top: 230px;
+padding-left: 10%;
+width: 60%;
+z-index : 2;
+}
+
+.hero-content h1 {
+font-size: 42px;
+line-height: 1.6;
+font-weight: bold;
+}
+
+.main-button {
+display: block;
+width: 530px;
+max-width: 100%;
+margin-top: 25px;
+padding: 20px;
+border-radius: 40px;
+background: #f7931e;
+color: #fff;
+text-decoration: none;
+text-align: center;
+font-size: 22px;
+font-weight: bold;
+}
+
+.memo {
+margin-top: 18px;
+font-size: 11px;
+line-height: 1.6;
+}
+
+/* No.1バッジ */
+.badge {
+position: absolute;
+top: 125px;
+left: 44%;
+width: 215px;
+height: 215px;
+border-radius: 50%;
+background: #f7931e;
+color: #fff;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+font-weight: bold;
+z-index : 1;
+}
+
+.badge strong {
+font-size: 65px;
+line-height: 1.1;
+}
+
+/* 背景の丸 */
+.back {
+position: absolute;
+top: 50px;
+right: -100px;
+width: 500px;
+height: 500px;
+background-color: #fff3e8;
+border-radius: 50%;
+}
+
+/* SP */
+@media screen and (max-width: 767px) {
+
+.header {
+height: 148px;
+padding: 0 38px;
+}
+
+.logo {
+font-size: 40px;
+}
+
+.nav {
+display: none;
+}
+
+.hamburger {
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+
+.hamburger span {
+width: 42px;
+height: 5px;
+background: #999;
+border-radius: 5px;
+}
+
+.main {
+min-height: 1400px;
+}
+
+.main_image {
+position: relative;
+width: 100%;
+height: 590px;
+border-radius: 0 0 45% 45%;
+}
+
+.hero-content {
+width: 100%;
+padding: 20px 38px 0;
+}
+
+.hero-content h1 {
+font-size: 42px;
+line-height: 1.7;
+}
+
+.main-button {
+width: 100%;
+margin-top: 40px;
+padding: 45px 10px;
+border-radius: 70px;
+font-size: 27px;
+}
+
+.memo {
+margin-top: 35px;
+font-size: 20px;
+}
+
+.badge {
+top: 555px;
+left: auto;
+right: 12%;
+width: 240px;
+height: 240px;
+}
+
+.badge strong {
+font-size: 85px;
+}
+
+.back {
+width: 295px;
+height: 295px;
+}
+}
+
